@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bibek Car Rental — Premium Car Rental Service</title>
+
+  <!--
+    ╔══════════════════════════════════════════════════════════╗
+    ║           BIBEK CAR RENTAL — carrental.html              ║
+    ║  Main HTML structure file                                ║
+    ║  • Links to carrental.css (styles)                       ║
+    ║  • Links to carrental.js  (interactivity)                ║
+    ║  Author : Bibek Yadav                                    ║
+    ║  Contact: Bibekydv51@gmail.com | +977 9763244805         ║
+    ╚══════════════════════════════════════════════════════════╝
+  -->
+
+  <!-- ── Google Fonts ─────────────────────────────────────── -->
+  <!-- Playfair Display: used for all headings/titles         -->
+  <!-- DM Sans        : used for all body & UI text           -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- ── External Stylesheet ──────────────────────────────── -->
+  <link rel="stylesheet" href="carrental.css" />
+</head>
+
+<!-- Default dark mode; toggled to light-mode via JS -->
+<body class="dark-mode">
+
+  <!-- ════════════════════════════════════════════════════════
+       STICKY NAVIGATION BAR
+       • Transparent on top of hero; gains background on scroll
+       • Hamburger button shown on mobile
+  ════════════════════════════════════════════════════════════ -->
+  </head>
+<body class="dark-mode">
+
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-text">BIBEK</span>
+      <span class="logo-divider"></span>
+      <span class="logo-sub">Car Rental</span>
+    </div>
+    <div class="nav-links">
+      <a href="#home"     class="nav-link active">Home</a>
+      <a href="#about"    class="nav-link">About</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#vehicles" class="nav-link">Vehicles</a>
+      <a href="#rates"    class="nav-link">Rates</a>
+      <a href="#blog"     class="nav-link">Blog</a>
+      <a href="#booking"  class="nav-link">Booking</a>
+      <a href="#contact"  class="nav-link">Contact</a>
+      <button id="theme-toggle" class="theme-btn">☀️ Light</button>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="#home"     class="mobile-link">Home</a>
+    <a href="#about"    class="mobile-link">About</a>
+    <a href="#services" class="mobile-link">Services</a>
+    <a href="#vehicles" class="mobile-link">Vehicles</a>
+    <a href="#rates"    class="mobile-link">Rates</a>
+    <a href="#blog"     class="mobile-link">Blog</a>
+    <a href="#booking"  class="mobile-link">Booking</a>
+    <a href="#contact"  class="mobile-link">Contact</a>
+  </div>
+
+  <section id="home" class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-content">
+      <p class="section-eyebrow">— Premium Car Rental Service Nepal —</p>
+      <div class="hero-car-icon" id="hero-icon">🏎️</div>
+      <h1 class="hero-title">Drive Your<br /><span class="gold">Dream Car</span> Today</h1>
+      <p class="hero-subtitle">Luxury &bull; Sports &bull; Family &bull; Everyday Rentals in Nepal</p>
+      <div class="hero-buttons">
+        <a href="#booking" class="btn-gold">Book Now →</a>
+        <a href="#vehicles" class="btn-outline">Explore Vehicles</a>
+      </div>
+    </div>
+    <div class="hero-dots">
+      <span class="dot active" data-slide="0"></span>
+      <span class="dot" data-slide="1"></span>
+      <span class="dot" data-slide="2"></span>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item"><span class="stat-num">500+</span><span class="stat-label">Happy Customers</span></div>
+      <div class="stat-item"><span class="stat-num">100+</span><span class="stat-label">Premium Cars</span></div>
+      <div class="stat-item"><span class="stat-num">24/7</span><span class="stat-label">Support</span></div>
+      <div class="stat-item"><span class="stat-num">5★</span><span class="stat-label">Avg Rating</span></div>
+    </div>
+  </section>
+
+  <section id="about" class="section alt-bg">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="section-eyebrow">About Us</p>
+          <h2 class="section-title">More Than a Rental.<br /><span class="gold">A Lifestyle.</span></h2>
+          <p class="body-text">Founded in Kathmandu, Bibek Car Rental has redefined the driving experience in Nepal. We curate only the finest vehicles  from everyday commuters to weekend SUVs ensuring every journey exceeds expectations.</p>
+          <p class="body-text">Our mission is simple: deliver flawless vehicles, exceptional service, and transparent pricing. Whether you need a rugged SUV for mountain roads or a sleek sedan for a business meeting, we have you covered.</p>
+          <div class="about-cards">
+            <div class="about-card"><span class="about-card-icon">🏆</span><strong>Award Winning</strong><small>Best Rental 2024</small></div>
+            <div class="about-card"><span class="about-card-icon">🔒</span><strong>Fully Insured</strong><small>All vehicles covered</small></div>
+            <div class="about-card"><span class="about-card-icon">⚙️</span><strong>Maintained Fleet</strong><small>Pre-trip inspection</small></div>
+            <div class="about-card"><span class="about-card-icon">💬</span><strong>24/7 Support</strong><small>Always reachable</small></div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-visual-inner">
+            <img src="photo.jpeg"
+                 alt="Kathmandu Nepal - Bibek Car Rental"
+                 onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600'" />
+          </div>
+          <div class="corner-accent top-right"></div>
+          <div class="corner-accent bottom-left filled"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 class="section-title">Our <span class="gold">Services</span></h2>
+      </div>
+      <div class="services-grid" id="services-grid"></div>
+    </div>
+  </section>
+
+  <section id="vehicles" class="section alt-bg">
+    <div class="container wide">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Fleet</p>
+        <h2 class="section-title">Premium <span class="gold">Vehicles</span></h2>
+      </div>
+      <div class="filter-bar" id="filter-bar"></div>
+      <div class="vehicles-grid" id="vehicles-grid"></div>
+    </div>
+  </section>
+
+  <div class="compare-panel hidden" id="compare-panel">
+    <div id="compare-content"></div>
+    <button class="compare-close" id="compare-close">✕</button>
+  </div>
+
+  <section id="rates" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Transparent Pricing</p>
+        <h2 class="section-title">Rate <span class="gold">List</span></h2>
+      </div>
+      <div class="table-wrapper">
+        <table class="rates-table" id="rates-table">
+          <thead>
+            <tr>
+              <th>Vehicle</th>
+              <th>Type</th>
+              <th>Daily</th>
+              <th>Weekly</th>
+              <th>Monthly</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="rates-body"></tbody>
+        </table>
+      </div>
+      <div class="coupon-row">
+        <div class="coupon-chip"><span class="coupon-code">🏷️ SAVE10</span><span class="coupon-desc">10% off any booking</span></div>
+        <div class="coupon-chip"><span class="coupon-code">🏷️ LUXURY20</span><span class="coupon-desc">20% off luxury vehicles</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-section">
+    <div class="stats-inner">
+      <div class="stat-counter" data-target="500" data-suffix="+"><span class="counter-num" id="c-customers">0+</span><span class="counter-label">Happy Customers</span></div>
+      <div class="stat-counter" data-target="100" data-suffix="+"><span class="counter-num" id="c-cars">0+</span><span class="counter-label">Premium Cars</span></div>
+      <div class="stat-counter" data-target="8" data-suffix="yrs"><span class="counter-num" id="c-exp">0yrs</span><span class="counter-label">Experience</span></div>
+      <div class="stat-counter" data-target="50" data-suffix="+"><span class="counter-num" id="c-cities">0+</span><span class="counter-label">Cities Covered</span></div>
+    </div>
+  </section>
+
+  <section id="blog" class="section alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Latest Stories</p>
+        <h2 class="section-title">From Our <span class="gold">Blog</span></h2>
+      </div>
+      <div class="blog-grid" id="blog-grid"></div>
+    </div>
+  </section>
+
+  <section id="booking" class="section booking-section">
+    <div class="container narrow">
+      <div class="section-header">
+        <p class="section-eyebrow">Reserve Your Ride</p>
+        <h2 class="section-title">Book <span class="gold">Your Car</span></h2>
+      </div>
+      <div class="booking-success hidden" id="booking-success">
+        <div class="success-icon">✅</div>
+        <strong>Booking Confirmed!</strong>
+        <p>We'll contact you within 30 minutes to confirm your reservation.</p>
+      </div>
+      <div class="booking-card">
+        <form id="booking-form" novalidate>
+          <div class="form-grid">
+            <div class="form-group"><label for="f-name">👤 Full Name</label><input type="text" id="f-name" name="name" required placeholder="Your name" /></div>
+            <div class="form-group"><label for="f-phone">📱 Phone Number</label><input type="tel" id="f-phone" name="phone" required placeholder="+977 ..." /></div>
+            <div class="form-group"><label for="f-email">📧 Email Address</label><input type="email" id="f-email" name="email" required placeholder="you@example.com" /></div>
+            <div class="form-group"><label for="f-vehicle">🚗 Select Vehicle</label><select id="f-vehicle" name="vehicle" required><option value="">Choose a vehicle...</option></select></div>
+            <div class="form-group"><label for="f-pickup">📍 Pickup Location</label><input type="text" id="f-pickup" name="pickup" required placeholder="Pickup point" /></div>
+            <div class="form-group"><label for="f-dropoff">🏁 Drop-off Location</label><input type="text" id="f-dropoff" name="dropoff" required placeholder="Drop-off point" /></div>
+            <div class="form-group"><label for="f-pickup-date">📅 Pickup Date</label><input type="date" id="f-pickup-date" name="pickupDate" required /></div>
+            <div class="form-group"><label for="f-return-date">📅 Return Date</label><input type="date" id="f-return-date" name="returnDate" required /></div>
+            <div class="form-group"><label for="f-days">🔢 Number of Days</label><input type="number" id="f-days" name="days" min="1" value="1" required /></div>
+            <div class="form-group"><label for="f-car-type">⛽ Car Type</label><select id="f-car-type" name="carType"><option>Petrol</option><option>EV</option><option>Diesel</option><option>Hybrid</option></select></div>
+            <div class="form-group"><label for="f-service">🛎️ Service</label><select id="f-service" name="service"></select></div>
+            <div class="form-group"><label for="f-coupon">🏷️ Coupon Code</label><input type="text" id="f-coupon" name="coupon" placeholder="SAVE10 or LUXURY20" /></div>
+            <div class="form-group full-width"><label for="f-message">💬 Additional Message</label><textarea id="f-message" name="message" rows="3" placeholder="Any special requests..."></textarea></div>
+          </div>
+          <div class="price-breakdown hidden" id="price-breakdown">
+            <p class="breakdown-title">Price Breakdown</p>
+            <div class="breakdown-row" id="bd-base"><span>Base Price (1 day)</span><span>Rs. 0</span></div>
+            <div class="breakdown-row discount hidden" id="bd-discount"><span id="bd-discount-label">Coupon</span><span id="bd-discount-val">-Rs. 0</span></div>
+            <div class="breakdown-total"><span>Total</span><span class="gold" id="bd-total">Rs. 0</span></div>
+          </div>
+          <div class="booking-actions">
+            <!-- <button type="submit" class="btn-gold full-btn">Confirm Booking</button> -->
+            <button type="button" id="wa-btn" class="btn-whatsapp full-btn">Confirm Booking</button>
+            <!-- <a id="gmail-link" href="#" class="full-btn"><button type="button" class="btn-outline full-btn">📧 Book via Gmail</button></a> -->
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Client Reviews</p>
+        <h2 class="section-title">What Our Clients <span class="gold">Say</span></h2>
+      </div>
+      <div class="testimonials-grid" id="testimonials-grid"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container narrow">
+      <div class="section-header">
+        <p class="section-eyebrow">Help Center</p>
+        <h2 class="section-title">Frequently Asked <span class="gold">Questions</span></h2>
+      </div>
+      <div class="faq-list" id="faq-list"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section booking-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2 class="section-title">Contact <span class="gold">Us</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item"><div class="contact-icon">📞</div><div><p class="contact-label">Call Us</p><a href="tel:9763244805" class="contact-value">+977 9763244805</a></div></div>
+          <div class="contact-item"><div class="contact-icon">📧</div><div><p class="contact-label">Email Us</p><a href="mailto:Bibekydv51@gmail.com" class="contact-value">Bibekydv51@gmail.com</a></div></div>
+          <div class="contact-item"><div class="contact-icon">📍</div><div><p class="contact-label">Visit Us</p><span class="contact-value">Kathmandu, Bagmati, Nepal</span></div></div>
+          <div class="contact-item"><div class="contact-icon">💬</div><div><p class="contact-label">WhatsApp</p><a href="https://wa.me/9763244805" target="_blank" class="contact-value">Chat with us instantly</a></div></div>
+          <div class="social-icons">
+            <div class="social-icon" title="Facebook">📘</div>
+            <div class="social-icon" title="Instagram">📸</div>
+            <div class="social-icon" title="Twitter">🐦</div>
+            <div class="social-icon" title="YouTube">▶️</div>
+          </div>
+        </div>
+        <div class="contact-form-card">
+          <h3>Send a Message</h3>
+          <p class="contact-form-note">💬 Your message will be sent directly via <strong>WhatsApp</strong></p>
+          <form id="contact-form">
+            <input type="text"  id="ct-name"    placeholder="Your Name"      class="form-input" required />
+            <input type="email" id="ct-email"   placeholder="Email Address"  class="form-input" required />
+            <input type="tel"   id="ct-phone"   placeholder="Phone Number"   class="form-input" />
+            <textarea           id="ct-message" placeholder="Your message..." class="form-input" rows="4"></textarea>
+            <button type="submit" class="btn-gold full-btn">💬 Send via WhatsApp →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">BIBEK</div>
+          <div class="footer-logo-sub">Car Rental</div>
+          <p class="footer-tagline">Nepal's premier luxury car rental service. We bring the finest vehicles to your doorstep across Kathmandu and beyond.</p>
+          <div class="newsletter">
+            <p class="newsletter-label">Newsletter</p>
+            <p class="newsletter-note">Enter your email — we'll send updates directly to your inbox</p>
+            <form id="newsletter-form" class="newsletter-row">
+              <input type="email" id="newsletter-email" placeholder="your@email.com" class="form-input newsletter-input" required />
+              <button type="submit" class="btn-gold newsletter-btn" title="Subscribe">→</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Quick Links</h4>
+          <a href="#home" class="footer-link">Home</a>
+          <a href="#about" class="footer-link">About</a>
+          <a href="#services" class="footer-link">Services</a>
+          <a href="#vehicles" class="footer-link">Vehicles</a>
+          <a href="#rates" class="footer-link">Rates</a>
+          <a href="#blog" class="footer-link">Blog</a>
+          <a href="#booking" class="footer-link">Booking</a>
+          <a href="#contact" class="footer-link">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Services</h4>
+          <span class="footer-link">Airport Pickup</span>
+          <span class="footer-link">Self Drive</span>
+          <span class="footer-link">Chauffeur Service</span>
+          <span class="footer-link">Wedding Rental</span>
+          <span class="footer-link">Long-Term Rental</span>
+          <span class="footer-link">Luxury Rental</span>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Vehicles</h4>
+          <span class="footer-link">Sports Cars</span>
+          <span class="footer-link">Luxury Cars</span>
+          <span class="footer-link">SUVs</span>
+          <span class="footer-link">EV Cars</span>
+          <span class="footer-link">Family Cars</span>
+          <span class="footer-link">Diesel Cars</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Bibek Car Rental. All rights reserved.</span>
+        <span>Designed with ♥ in Nepal | 📞 9763244805</span>
+      </div>
+    </div>
+  </footer>
+  <script src="carrental.js"></script>
+
+</body>
+</html>
